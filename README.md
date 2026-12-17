@@ -8,6 +8,7 @@
 <p align="left">
   <a href="https://gitstar-ranking.com/yutkat"><img alt="Gitstar ranking" height="20" src="https://img.shields.io/endpoint?label=star%20ranking&logo=github&style=flat&url=https%3A%2F%2Fgitstar-ranking.com%2Fusers%2Fyutkat%2Fshields" /></a>
   <a href="https://user-badge.committers.top/japan/yutkat"><img alt="committers.top rank" height="20" src="https://user-badge.committers.top/japan/yutkat.svg" /></a>
+  <a href="https://committed.top/dev/yutkat"><img alt="#5 in Tokyo on committed" height="20" src="https://img.shields.io/badge/committed-%235%20in%20Tokyo-10b981?style=flat" /></a>
   <a href="https://github.com/gayanvoice/top-github-users/blob/main/markdown/followers/japan.md"><img alt="Followed rank in Japan" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyutkat%2Fyutkat%2Fmain%2Fassets%2Fgithub-followed-ranking.json&query=key&prefix=%23&label=followed%20rank&color=brightgreen&logo=github" /></a>
 </p>
 
