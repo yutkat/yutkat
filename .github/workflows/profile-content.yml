@@ -39,10 +39,21 @@ jobs:
           max-labels: 15
 
       - name: Fetch followed ranking
-        run: >
-          curl -s https://raw.githubusercontent.com/gayanvoice/top-github-users/main/cache/japan.json |
-          jq 'to_entries | .[] | select(.value.login == "yutkat")' |
-          jq '.key += 1' > assets/github-followed-ranking.json
+        # Keep the previous file and the other updates if committed.top is unavailable
+        continue-on-error: true
+        shell: bash
+        run: |
+          curl -fsS --retry 3 https://committed.top/data/u/yu.json |
+            jq -e '.yutkat
+              | (.placements | INDEX(.slug)) as $places
+              | {
+                  key: $places.japan.ranks.followers,
+                  followers: .user.followers,
+                  japanCommitsRank: $places.japan.ranks.commits,
+                  japanScoreRank: $places.japan.ranks.score
+                }
+              | select(.key and .japanCommitsRank and .japanScoreRank)' > "$RUNNER_TEMP/ranking.json"
+          mv "$RUNNER_TEMP/ranking.json" assets/github-followed-ranking.json
 
       - name: Archive production artifacts
         uses: actions/upload-artifact@v7
