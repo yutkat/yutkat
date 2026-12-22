@@ -4,17 +4,16 @@
   <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=yutkat" alt="yutkat" /></a>
   <a href="https://github.com/yutkat?tab=followers"><img alt="GitHub followers" height="20" src="https://img.shields.io/github/followers/yutkat?label=follow&logo=github&style=flat" /></a>
   <a href="https://github.com/yutkat?tab=repositories&sort=stargazers"><img alt="GitHub stars" height="20" src="https://img.shields.io/github/stars/yutkat?logo=github&style=flat" /></a>
+  <a href="https://git-star-ranking.com/yutkat"><img alt="GitHub star ranking" height="20" src="https://img.shields.io/endpoint?label=star%20ranking&logo=github&style=flat&url=https%3A%2F%2Fgit-star-ranking.com%2Fusers%2Fyutkat%2Fshields" /></a>
 </p>
 <p align="left">
-  <a href="https://gitstar-ranking.com/yutkat"><img alt="Gitstar ranking" height="20" src="https://img.shields.io/endpoint?label=star%20ranking&logo=github&style=flat&url=https%3A%2F%2Fgitstar-ranking.com%2Fusers%2Fyutkat%2Fshields" /></a>
   <a href="https://committed.top/dev/yutkat"><img alt="Score rank in Japan on committed" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyutkat%2Fyutkat%2Fmain%2Fassets%2Fgithub-followed-ranking.json&query=japanScoreRank&prefix=%23&suffix=%20in%20Japan&label=committed%20score&color=10b981&style=flat" /></a>
+  <a href="https://committed.top/japan/stars"><img alt="Star rank in Japan" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyutkat%2Fyutkat%2Fmain%2Fassets%2Fgithub-followed-ranking.json&query=japanStarsRank&prefix=%23&suffix=%20in%20Japan&label=star%20rank&color=brightgreen&logo=github" /></a>
   <a href="https://committed.top/japan/commits"><img alt="Commits rank in Japan" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyutkat%2Fyutkat%2Fmain%2Fassets%2Fgithub-followed-ranking.json&query=japanCommitsRank&prefix=%23&suffix=%20in%20Japan&label=commits%20rank&color=brightgreen&logo=github" /></a>
-  <a href="https://committed.top/japan/followers"><img alt="Followed rank in Japan" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyutkat%2Fyutkat%2Fmain%2Fassets%2Fgithub-followed-ranking.json&query=key&prefix=%23&label=followed%20rank&color=brightgreen&logo=github" /></a>
+  <a href="https://committed.top/japan/followers"><img alt="Followed rank in Japan" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyutkat%2Fyutkat%2Fmain%2Fassets%2Fgithub-followed-ranking.json&query=key&prefix=%23&suffix=%20in%20Japan&label=followed%20rank&color=brightgreen&logo=github" /></a>
 </p>
 
 <p align="left">
-  <a href="https://markdown.new/https://x.com/yutkat"><img alt="X followers" height="20" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fmarkdown.new%2Fhttp%3A%2F%2Fx.com%2Fyutkat&search=%28%5Cd%5B%5Cd%2C%5C.%5D*%29%5Cs*Followers&replace=%241&label=followers&logo=x&color=blue" /></a>
-  <a href="https://markdown.new/https://x.com/yutkat"><img alt="X posts" height="20" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fmarkdown.new%2Fhttp%3A%2F%2Fx.com%2Fyutkat&search=%28%5Cd%5B%5Cd%2C%5C.%5D*%29%5Cs%2Bposts&replace=%241&flags=ims&label=posts&logo=x&color=blue" /></a>
   <a href="https://bsky.app/profile/yutkat.github.io"><img src="https://badgen.org/img/bluesky/yutkat.github.io/followers?style=flat" alt="Followers" /></a>
   <a href="https://bsky.app/profile/yutkat.github.io"><img src="https://badgen.org/img/bluesky/yutkat.github.io/posts?style=flat" alt="Posts" /></a>
   <a href="https://www.reddit.com/user/yutkat"><img alt="Reddit karma" height="20" src="https://img.shields.io/reddit/user-karma/combined/yutkat?label=Reddit&logo=reddit&style=flat" /></a>

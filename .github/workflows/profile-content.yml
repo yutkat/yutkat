@@ -50,9 +50,10 @@ jobs:
                   key: $places.japan.ranks.followers,
                   followers: .user.followers,
                   japanCommitsRank: $places.japan.ranks.commits,
-                  japanScoreRank: $places.japan.ranks.score
+                  japanScoreRank: $places.japan.ranks.score,
+                  japanStarsRank: $places.japan.ranks.stars
                 }
-              | select(.key and .japanCommitsRank and .japanScoreRank)' > "$RUNNER_TEMP/ranking.json"
+              | select(.key and .japanCommitsRank and .japanScoreRank and .japanStarsRank)' > "$RUNNER_TEMP/ranking.json"
           mv "$RUNNER_TEMP/ranking.json" assets/github-followed-ranking.json
 
       - name: Archive production artifacts
