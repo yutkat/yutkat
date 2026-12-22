@@ -14,6 +14,8 @@
 </p>
 
 <p align="left">
+  <a href="https://x.com/yutkat"><img alt="X followers" height="20" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fmarkdown.new%2Fhttps%3A%2F%2Ftwstalker.com%2Fyutkat&search=%28%5Cd%5B%5Cd%2C.%5D*%5BKM%5D%3F%29%20Followers&replace=%241&label=followers&logo=x&color=blue" /></a>
+  <a href="https://x.com/yutkat"><img alt="X posts" height="20" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fmarkdown.new%2Fhttps%3A%2F%2Ftwstalker.com%2Fyutkat&search=%28%5Cd%5B%5Cd%2C.%5D*%5BKM%5D%3F%29%20Tweets&replace=%241&label=posts&logo=x&color=blue" /></a>
   <a href="https://bsky.app/profile/yutkat.github.io"><img src="https://badgen.org/img/bluesky/yutkat.github.io/followers?style=flat" alt="Followers" /></a>
   <a href="https://bsky.app/profile/yutkat.github.io"><img src="https://badgen.org/img/bluesky/yutkat.github.io/posts?style=flat" alt="Posts" /></a>
   <a href="https://www.reddit.com/user/yutkat"><img alt="Reddit karma" height="20" src="https://img.shields.io/reddit/user-karma/combined/yutkat?label=Reddit&logo=reddit&style=flat" /></a>
